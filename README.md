@@ -78,13 +78,13 @@ python3 imgcrypt <mode> <input> <output> -p <password>
 # 🔐 Encrypt an Image
 
 ```bash
-python3 imgcrypt enc image.jpg encrypted.img -p "MyStrongPassword123!"
+python3 imgcrypt enc image.jpg encrypted.jpg -p "MyStrongPassword123!"
 ```
 
 Example Output
 
 ```
-[+] Encrypted -> encrypted.img
+[+] Encrypted -> encrypted.jpg
 ```
 
 The output file contains encrypted binary data and cannot be opened until decrypted with the correct password.
@@ -94,7 +94,7 @@ The output file contains encrypted binary data and cannot be opened until decryp
 # 🔓 Decrypt an Image
 
 ```bash
-python aes_image.py dec encrypted.img recovered.jpg -p "MyStrongPassword123!"
+python imgcrypt dec encrypted.jpg recovered.jpg -p "MyStrongPassword123!"
 ```
 
 Example Output
